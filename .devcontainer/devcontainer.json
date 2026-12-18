@@ -1,0 +1,20 @@
+{
+  "name": "Lab 1.1 - Memory System",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "Continue.continue"
+      ],
+      "settings": {
+        "continue.telemetryEnabled": false
+      }
+    }
+  },
+  "secrets": {
+    "OPENROUTER_API_KEY": {
+      "description": "OpenRouter API key — gives you access to the coding assistant and all lab models"
+    }
+  }
+}
