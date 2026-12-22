@@ -18,9 +18,14 @@ See the lab handout distributed via the course LMS for full instructions.
 
 ## Setup (Local)
 
+**Python version:** Requires **Python 3.11–3.14** (3.12 or 3.13 recommended). Python 3.15 is not yet supported because `onnxruntime` (a `chromadb` dependency) does not publish `cp315` wheels yet.
+
 In GitHub Codespaces, `OPENROUTER_API_KEY` is injected automatically. If running locally:
 
 ```bash
+python3.12 -m venv .venv   # or python3.13
+source .venv/bin/activate
+pip install -r requirements.txt
 cp .env.example .env
 # Add your OPENROUTER_API_KEY in .env
 # Optional: set OPENROUTER_BASE_URL if using a custom proxy/gateway endpoint (defaults to https://openrouter.ai/api/v1)
