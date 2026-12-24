@@ -5,6 +5,8 @@
 
 See the lab handout distributed via the course LMS for full instructions.
 
+> **Python version:** Use **Python 3.11–3.13** (Python 3.14+ is not yet supported by all dependencies such as `chromadb`/`onnxruntime`).
+
 ## Files
 
 | File | Description |
